@@ -1,120 +1,141 @@
-# Activity-B
+## Notes
 
-Notes
-Business Context 40 minutes
-Requirements 25 minutes
-Problem Decomposition 25 minutes
-KPIs & Acceptance Criteria 20 minutes
-Proposed Solution 30 minutes
-Justification 40 minutes
-Activity A Checklist
-Business Context
-[ ] Client Brief Review
-Clear Understanding of goals
-Digital solution
-Assumptions stated (such as company size, budget, timeline)
-[ ] Stakeholders
-Internal stakeholders
-External Stakeholders
-Stakeholder Impact on design and delivery explained
-[ ] Constraints
-Legal constraint
-Budget constraint
-Time constraint
-[ ] Empathy Mapping
-Example user persona defined
-Says, Thinks, Does, Feels, Pains, Gains.
-Link user frustrations to system needs (complexity, cost, etc)
-[ ] SWOT Analysis
-Strengths
-Weaknesses
-Opportunities
-Threats
-[ ] User Stories and Acceptance
-Multiple user roles identified
-Clear format (example: "As a user, I want, so that")
-Acceptance criteria defined for each scenario
-[ ] Functional and Non-Functional requirements
-Anything that would be a webpage or feature (Functional requirement)
-UX principles, Security, Performance, Scalability, Maintainability
-[ ] Decomposition of Requirements
-Decomposition Diagram (Identify problems, func and non func requirements, user stories and acceptance criteria)
-Seperation of features
+1. Business Context 40 minutes 
+2. Requirements 25 minutes 
+3. Problem Decomposition 25 minutes 
+4. KPIs & Acceptance Criteria 20 minutes 
+5. Proposed Solution 30 minutes 
+6. Justification 40 minutes 
 
-[ ] KPI's and User Acceptance
 
-User growth
-Average spending
-Trends
-Reviews and ratings
-Feedback
-Quantified success/failed thresholds
-Clear measureable outcomes
-Proposed Solution
-[ ] Description of the Proposed Solution
-Explaining the functional and non functional requirements alot further
-Justification
-[ ] ​Meet the Client and User Needs
-Link between user stories and features
-Improves satisfaction
-Reduces workload
-[ ] Risks, Mitigations and Wider issues
-Cybersecurity threats identified
-Mitigations for said threats
-Data accuracy and misinformation risks
-[ ] Regulatory Guidelines and legal requirements
-GDPR complaince explained with users rights and penalties
-WCAG accessibility principles covered
-Legal planning and land-use considerations included
-[ ] Appendix
-Activity B Checklist
-Visual Interface Design
-[ ] Wireframes Created
-- [ ] Whitespace
-[ ] UX Principles (1. User-centricity, 2. Consistency, 3. Hierarchy, 4. Context, 5. User control, 6. Accessibility, 7. Usability)
-[ ] Make look good
 
-[ ] Accessibility Features Included
-[ ] Annotations
-[ ] User Journey
-[ ] Front end requirements
-[ ] Back end requirements
-Data Requirements
-[ ] ERD Completed
-[ ] Use Case Diagram
-[ ] Data Dictionary
-[ ] Data Flow Diagram
-Algorithms
-[ ] Flow charting
+
+
+## Activity A Checklist
+### Business Context
+- [ ] Client Brief Review
+- Clear Understanding of goals
+- Digital solution
+- Assumptions stated (such as company size, budget, timeline)
+- [ ] Stakeholders
+- Internal stakeholders
+- External Stakeholders
+- Stakeholder Impact on design and delivery explained
+- [ ] Constraints
+- Legal constraint
+- Budget constraint
+- Time constraint
+- [ ] Empathy Mapping
+- Example user persona defined
+- Says, Thinks, Does, Feels, Pains, Gains.
+- Link user frustrations to system needs (complexity, cost, etc)
+- [ ] SWOT Analysis
+- Strengths
+- Weaknesses
+- Opportunities
+- Threats
+- [ ] User Stories and Acceptance
+- Multiple user roles identified
+- Clear format (example: "As a user, I want, so that")
+- Acceptance criteria defined for each scenario
+- [ ] Functional and Non-Functional requirements
+- Anything that would be a webpage or feature (Functional requirement)
+- UX principles, Security, Performance, Scalability, Maintainability
+- [ ] Decomposition of Requirements
+- Decomposition Diagram (Identify problems, func and non func requirements, user stories and acceptance criteria)
+- Seperation of features
+
+- [ ] KPI's and User Acceptance
+- User growth
+- Average spending
+- Trends
+- Reviews and ratings
+- Feedback
+- Quantified success/failed thresholds
+- Clear measureable outcomes
+### Proposed Solution
+- [ ] Description of the Proposed Solution
+- Explaining the functional and non functional requirements alot further
+### Justification 
+- [ ] Meet the Client and User Needs
+- Link between user stories and features
+- Improves satisfaction
+- Reduces workload
+- [ ] Risks, Mitigations and Wider issues
+- Cybersecurity threats identified
+- Mitigations for said threats
+- Data accuracy and misinformation risks
+- [ ] Regulatory Guidelines and legal requirements
+- GDPR complaince explained with users rights and penalties
+- WCAG accessibility principles covered
+- Legal planning and land-use considerations included
+- [ ] Appendix
+- Make sure to discuss throughout
+
+
+
+
+
+
+## Activity B Checklist
+
+### Visual Interface Design
+- [ ] Wireframes Created
+- - [ ] Whitespace, common conventions, hierarchy
+- - [ ] UX Principles (1. User-centricity, 2. Consistency, 3. Hierarchy, 4. Context, 5. User control, 6. Accessibility, 7. Usability)
+
+
+- [ ] Make look good
+- [ ] Accessibility Features Included
+- [ ] Annotations
+- [ ] User Journey
+- [ ] Front end requirements
+- [ ] Back end requirements
+
+### Data Requirements
+- [ ] ERD Completed
+- [ ] Use Case Diagram
+- [ ] Data Dictionary
+- [ ] Data Flow Diagram
+### Algorithms
+- [ ] Flow charting
+
 ### Test Strategy
 
-[ ] Functionality testing
-[ ] Usability testing
-[ ] Interface testing
-[ ] Database Testing
-[ ] Compatability Testing
-[ ] Performance Testing
-[ ] Security Testing
-[ ] Crowd Testing
-[ ] Accessibility Testing
-[ ] Acceptance Testing
-[ ] Alpha Testing
-[ ] Beta Testing
-[ ] Black Box/White Box Testing
-Task 3a
-[ ] Aim of the feedback process
-[ ] Technical users
-[ ] Non-Technical users
-[ ] Interview Questions
-[ ] Observation Testing
-[ ] How testing will be carried out
-[ ] Data recording
-[ ] Data Analysis method (Quantitative, Qualitative, Triangulation, Prioritisation)
-[ ] Action Plan
-[ ] Survey Questions + Interview Questions
-Task 3b
-[ ] Asset and content
-[ ] Requirement Evaluation
-[ ] Use of Evidence
-[ ] Improvements
-[ ] Writing Quality
+- [ ] Functionality testing
+- [ ] Usability testing
+- [ ] Interface testing
+- [ ] Database Testing
+- [ ] Compatability Testing
+- [ ] Performance Testing
+- [ ] Security Testing
+- [ ] Crowd Testing
+- [ ] Accessibility Testing
+- [ ] Acceptance Testing
+- [ ] Alpha Testing
+- [ ] Beta Testing
+- [ ] Black Box/White Box Testing
+
+
+## Task 3a
+- [ ] Aim of the feedback process
+- [ ] Technical users
+- [ ] Non-Technical users
+- [ ] Interview Questions
+- [ ] Observation Testing
+- [ ] How testing will be carried out
+- [ ] Data recording
+- [ ] Data Analysis method (Quantitative, Qualitative, Triangulation, Prioritisation)
+- [ ] Action Plan
+- [ ] Survey Questions + Interview Questions
+- [ ] Gathering feedback
+- Feedback from different categories (age group, experience, etc)
+- Explain why these groups in particular
+
+## Task 3b 
+- [ ] Asset and content
+- [ ] Requirement Evaluation
+- [ ] Use of Evidence
+- [ ] Improvements
+- [ ] Writing Quality
+ 
